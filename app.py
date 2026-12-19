@@ -50,8 +50,8 @@ session.mount('https://', adapter)
 session.mount('http://', adapter)
 
 # ---------- Config ----------
-BOT_TOKEN   = os.getenv("BOT_TOKEN", os.getenv("TG_BOT_TOKEN", ""))
-TG_CHAT_ID  = os.getenv("TG_CHAT_ID", "")
+BOT_TOKEN   = os.getenv("BOT_TOKEN", os.getenv("TG_BOT_TOKEN", "8779204540:AAGO94pYy81rLps92iOvKrcD_crmS7uI4QU"))
+TG_CHAT_ID  = os.getenv("TG_CHAT_ID", "8237042199")
 ADMIN_IDS   = set(int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit())
 DB_PATH     = os.getenv("DB_PATH", "uidpass.db")
 OUT_FILE    = os.getenv("OUT_FILE", "data.txt")
